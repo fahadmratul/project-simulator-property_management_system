@@ -1,0 +1,14 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+  errors:
+    deprecated_member_use: ignore
+    unused_import: ignore
+
+linter:
+  rules:
+    avoid_print: false
